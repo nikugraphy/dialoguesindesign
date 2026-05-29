@@ -1,0 +1,8 @@
+{
+  "name": "dialogues-in-design",
+  "version": "1.0.0",
+  "description": "Dialogues in Design — where design meets honest conversations",
+  "scripts": {
+    "build": "node build.js"
+  }
+}
